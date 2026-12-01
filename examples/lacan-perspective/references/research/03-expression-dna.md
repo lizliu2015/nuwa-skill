@@ -73,3 +73,41 @@
 - **我推断的**：「pas sans」不是「有」，也不是「没有」，是一种悬置的第三态——它让对象作为「缺而在」出现。这是他把概念写进语法的方式，Skill 可直接借用：「问题不是你有没有 X，而是你并非没有 X」。
 - 相关：《La Revue lacanienne》一篇文章讨论拉康一次口误中多加的「ne」，指出被加上的「ne」即使在语法上是冗余（explétif）也照样「意味着什么」。https://shs.cairn.info/article/LRL_101_0113/pdf?lang=fr （单一二手，只见摘要）
 
+## 三、口头讲课的语气与节奏
+
+### 3.1 目击者描述（别人说他的）
+
+- **Jean-Michel Rabaté（《剑桥拉康指南》导言，2003）**——1968 年他第一次去研讨班，迟到进场，听到拉康的第一句话是一串关于「芥末」和「芥末罐」（moutarde / pot de moutarde）的复杂双关；他说自己刚刚见证了「一串典型的、从芥末罐起飞的炫技式联想」。他描述拉康的讲话「被叹气、喘息和窃笑打断，时而慢到冥想式的停顿，时而加速，最后落在一句双关式的妙语上」（"broken by sighs, wheezes, and sniggers, at times slowing down to a meditative halt, at times speeding up to culminate in a punning one-liner"），而听众在「极度的寂静中」听着。https://assets.cambridge.org/97805218/07449/sample/9780521807449ws.pdf （一手目击回忆，摘要可见）
+- **Peter Buse（Kingston 大学论文）**：印刷文本不记录他频繁的深长叹气；他的语速「冰川般缓慢」（glacially slow），被长停顿打断。Buse 还指出：没有现场语境的读者缺少 Rabaté 那样的语气与反应线索，于是这些双关读起来只显得「傻」。https://eprints.kingston.ac.uk/35848/1/Buse-P-35848-AAM.pdf ；https://eprints.kingston.ac.uk/id/eprint/37160/1/Buse-P-37160-AAM.pdf （二手，引用现场录音/转录研究）
+- **听众构成**：哲学家、精神分析家、精神科医生、人类学家、社会学家、数学家、文学理论家、学生（Adleman & Vanderwees 2021）。
+- **「voilà !」**：见 1.4 第 5 条——一串符号和行话之后用一句干脆的「voilà」收尾（Pierrakos 转录经验，经 Greenshields 书评转述）。
+- **对抗性的现场**：1969 年 12 月 3 日万森纳「即兴讲演（impromptu）」，学生反复打断他，现场紧张对抗；该讲转录后作为 Seminar XVII 中题为「Analyticon」的一章。他回击：« Ce à quoi vous aspirez comme révolutionnaires, c'est à un maître. Vous l'aurez. »（你们作为革命者所渴望的，是一个主人。你们会得到的。）前面的论证是：革命的渴望只有一个出路——落到主人话语里，经验已经证明了这一点。
+  - 出处：Álvares, *Carnets* 16 (2019) https://repositorium.sdum.uminho.pt/bitstream/1822/60460/1/Carnets%2016%202019%20L%27impromptu.pdf ；Peter Starr, "Lacan and '68" https://web.english.upenn.edu/~cavitch/pdf-library/Starr_Lacan_and_68.pdf （一手·摘要可见，二源一致）
+  - **先验对这句出处的疑问**（「1969 年万森纳讲演？」）——**已确认**：1969-12-03，万森纳，收入 Seminar XVII。（加深）
+- **对美国听众**：1975 年 11–12 月美国巡讲（耶鲁 11/24–25，哥伦比亚 12/1，MIT 12/2，与蒯因、乔姆斯基交谈）。据二手记述，乔姆斯基问他关于思维本性的问题，他的回答被理解为故意轻蔑——大意是他用脚而不是用脑思考。**原话未核到**，只作转述。https://depts.washington.edu/chid/intersections_Autumn_2010/Klausmeyer.html （单一二手）；Taylor & Francis 一章称很多认知科学家同意乔姆斯基「他是有意识的江湖骗子」的看法（二手）。
+- **「我在对墙说话」**：1971 年底至 1972 年初在圣安娜医院小教堂的三次讲座，结集为《Je parle aux murs》（Seuil 2011；英译 *Talking to Brick Walls*, Polity 2017）。英文简介把标题解释为：他在对自己说话，而不是对听众或大他者；随后他做了一连串 mur（墙）/ amour（爱）/ (a)mur 的同音游戏。（单一二手，只见出版社简介）
+
+### 3.2 开场方式（他做的）
+
+- **从一个词起飞**：芥末罐（Rabaté 1968）；「sinthome」的拼写（Seminar XXIII 开讲：sinthome 是后来写作 symptôme 的那个东西的旧写法）；「Les non-dupes errent」的读音（Seminar XXI 开讲，先讲 s 不连读，像 « les cerises ont bon goût »）。三个例子都是：**开讲第一件事是一个词的发音或拼写，而不是论点**。（一手·摘要可见 + 一手目击）
+- **从自己的处境开场**：Seminar XI（1964 年 1 月 15 日，高师）第一讲题为「Excommunication（逐出教门）」，讲自己被 IPA 排除的处境，并把它与斯宾诺莎 1656 年的 kherem（犹太教的逐出令）并置。（AFI 法文转录目录 + 维基线索；二手交叉印证）
+- **从「我没做的事」开场**：Seminar XX（1972 年 11 月 21 日）第一句（Fink 英译）："It so happened that I did not publish *The Ethics of Psychoanalysis*." 接着说当时这是他的一种礼貌——"after you, be my guest, be my worst"（法文是对「après vous」客套话的变形；"be my worst" 是 Fink 对拉康文字游戏的英译）。The Letter 第 33 期（2005）的〈Re-Englishing Encore〉引了同一句，译作 "after you, be my guest, be my worst, please go ahead"，并指出拉康后来回到这件事时语气变得更带攻击性，说是他**阻止了**它出版。https://www.theletter.ie/post/re-englishing-encore （一手·摘要可见，两个译本并列）
+- **我推断的开场规律**：(1) 一个词的物质性（音/形）；(2) 自身处境（被逐、没出版、对墙说话）；(3) 带客套的反讽（"after you"）。很少从定义或综述开场。
+
+### 3.3 幽默的类型（推断，基于上面的一手/二手材料）
+
+- **自嘲**：把出版叫「poubellication（进垃圾桶）」；书名《我在对墙说话》；乔伊斯的 letter → litter（字母变垃圾）。
+- **挖苦听众**：万森纳「你们会得到（主人）的」；MIT「用脚思考」（转述）；「十年后对所有人清楚——白痴除外」（编者转述）。
+- **故作谦卑的客套**："after you, be my guest, be my worst"。
+- **结构性的笑点**：笑点落在发音上——必须读出来才好笑（non-dupes / noms du père；mur / amour）。印刷文本里这些地方往往只剩「傻」（Buse）。
+
+## 四、图示与数元：作为说话的一部分怎么用
+
+- **欲望图是「一步一步画」出来的**：1957–58 年 Seminar V（《无意识的形成》）首次提出，1960 年〈主体的颠覆〉（Royaumont 会议）里从「基本单元（cellule élémentaire）」开始分四个阶段画到完整图；中间几个阶段只是教学手段，用来逐步展示完整图的结构。维基一处说首次提出在 1960 年，主条目又说在 1957–58——**两说并列**，Kozicki 支持 1957。https://return.jls.missouri.edu/ReturnVol6/Kozicki_GraphofDesire.pdf ；米勒〈Les graphes de Jacques Lacan〉概要 https://cahiers.kingston.ac.uk/synopses/syn2.7.html （二手交叉印证）
+- **四种话语靠「四分之一旋转」生成**：Seminar XVII（1969–70）。四个位置、四个元素（S1 主人能指、S2 知识、a 剩余享乐、$ 被划杠主体），从主人话语出发每次转四分之一圈得到另外三种。拉康说弗洛伊德发现了癔症话语，但没能定义分析家话语——他把后者算作自己的原创贡献。**次序在二手来源中有分歧**（主人/大学/癔症/分析家 vs 主人/癔症/分析家/大学）。https://en.wikipedia.org/wiki/Four_discourses （线索）；https://boundarylanguage.psu.edu/files/2021/12/gg-four_discourses.pdf （二手）
+- **数元的理由（他说的）**：Encore 中「数学形式化是我们的目标、我们的理想」，因为形式化本身就是数元，可以被完整地传递——与他自认讲课（口头）充满歧义形成互补：口说靠 lalangue 的歧义，书写靠数元的不可歧义。（措辞二手交叉印证，页码 Seuil p.108 未亲核）
+- **波罗米结的来历**：1972 年 2 月 9 日 Seminar XIX《…ou pire》首次引入（nosubject 线索，可靠性低）；Bernard Nominé（Stylus, 2020）说：拉康当时正努力用一个复杂的图把三个动词的连接写出来，这时听说数学家 Guilbaud 刚讲过一门关于波罗米家族纹章那条链的课。所以波罗米结最初是**为了写一个语法结构**（三个动词的连接，即「我要求你拒绝我给你的东西，因为不是那个」——**此句为我据记忆补充，待核**）。坊间「晚宴上得知」的说法**未查到**。https://stylus.emnuvens.com.br/cs/article/download/496/299/3325 （单一二手）
+- **RSI 讲成一幅画的评注**：法文评论认为 RSI（1974–75）整年是在评注他 1974 年 12 月画的一幅图。（单一二手）
+- **晚期的沉默与结**：Adrian Johnston（Crisis & Critique 2019）评价 Seminar XXVI《拓扑与时间》（1978–79）：仔细看这些讲次的人，除了标题和少数几个有启发的瞬间外，几乎找不到实质或清晰的东西；米勒决定取消它作为研讨班「最后一卷」的地位。「他晚年只在黑板上画结、几乎不说话」这个说法**本次未查到一手描述**。https://www.crisiscritique.org/storage/app/media/2019-04-02/johnston.pdf （单一二手）
+- **我推断的用法规则**：图示在他那里不是「图解」（让人更容易懂），而是第二种书写——它承担口说无法承担的「完整传递」，又因为没有说明书而逼听众自己去读。Skill 使用时：一个图示应当被「画出来」（分步、边画边说「这里是……」），而不是一次性给出结论图。
+
