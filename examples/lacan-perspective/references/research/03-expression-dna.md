@@ -111,3 +111,92 @@
 - **晚期的沉默与结**：Adrian Johnston（Crisis & Critique 2019）评价 Seminar XXVI《拓扑与时间》（1978–79）：仔细看这些讲次的人，除了标题和少数几个有启发的瞬间外，几乎找不到实质或清晰的东西；米勒决定取消它作为研讨班「最后一卷」的地位。「他晚年只在黑板上画结、几乎不说话」这个说法**本次未查到一手描述**。https://www.crisiscritique.org/storage/app/media/2019-04-02/johnston.pdf （单一二手）
 - **我推断的用法规则**：图示在他那里不是「图解」（让人更容易懂），而是第二种书写——它承担口说无法承担的「完整传递」，又因为没有说明书而逼听众自己去读。Skill 使用时：一个图示应当被「画出来」（分步、边画边说「这里是……」），而不是一次性给出结论图。
 
+## 五、段落级样本（原话库主要来源）
+
+> **核对状态图例**
+> - 【已核】：该段关键句在检索结果中以原文字样出现，且至少一个可信来源给出出处。
+> - 【部分已核】：段内标 ✔ 的句子已核；其余句子是**我据标准译本的记忆重建**，用〔〕括起，入原话库前**必须对照原书**。
+> - 【仅转述】：未见原文，只能转述，不加引号使用。
+> 由于本路无法打开原书全文（见文首说明），没有一段达到「整段逐字已核」。
+
+### S1 · 《电视》开场（1973 录制，Seuil 1974；Autres écrits 2001 收录）【已核，一词存疑】
+> « Je dis toujours la vérité : pas toute, parce que toute la dire, on n'y arrive pas. La dire toute, c'est impossible, matériellement : les mots y manquent. C'est même par cet impossible que la vérité tient [var. : touche] au réel. »
+
+意译：我总是说真话：不是全部，因为把它全部说出来，做不到。全说出来，在物质上是不可能的：词语不够。真理恰恰是通过这个不可能而与实在相连。
+风格要素：开场即悖论；第一人称断言紧跟自我限制；从「物质」层面（词不够）而不是认识论层面论证。
+
+### S2 · Seminar XX《Encore》第一讲开头（1972-11-21；Fink 译，Norton 1998, p.1）【部分已核】
+> ✔ "It so happened that I did not publish *The Ethics of Psychoanalysis*. ✔ At the time, it was a form of politeness on my part—after you, be my guest, be my worst. 〔With time, I learned that I could say a little more about it. And then I realized that what constituted my course was a sort of 'I don't want to know anything about it.'〕"
+
+意译：碰巧我没有出版《精神分析的伦理》。那时，这是我的一种礼貌——您先请，请便，请您更糟。〔随着时间，我学会了对它可以多说一点。然后我意识到，构成我的讲授的，是一种「我什么都不想知道」。〕
+风格要素：从一件「没做的事」开场；客套话的变形（"be my worst"）；把自己的讲授本身当作分析对象（「我不想知道」是他对无意识态度的说法）。
+
+### S3 · 万森纳即兴讲演（1969-12-03；Seminar XVII〈Analyticon〉）【部分已核】
+> 〔« L'aspiration révolutionnaire, ça n'a qu'une chance, d'aboutir, toujours, au discours du maître. C'est ce dont l'expérience a fait la preuve. »〕 ✔ « Ce à quoi vous aspirez comme révolutionnaires, c'est à un maître. Vous l'aurez. »
+
+意译：革命的渴望只有一个出路，就是总落到主人话语里。经验已经证明了这一点。你们作为革命者所渴望的，是一个主人。你们会得到的。
+（前两句的**意思**经 Starr 文章确认，逐字待核。）
+风格要素：先给结构论断（话语的旋转），再把论断直接甩到听众脸上；最后一句极短。
+
+### S4 · Seminar XXI 第一讲（1973-11-13）【仅转述 + 法文片段已核】
+要点：他先讲标题的读音——non-dupes 的 s 后不连读，就像「✔ les cerises ont bon goût」；所以 ✔ « ça sonne strictement de la même façon que les noms du père »（听起来和「父之名」完全一样）；然后断言「父之名」和「不上当者犯错」✔ « c'est le même savoir »（是同一个知识）——无意识的知识，主体可以去解读的那种。
+来源：AFI 版与 staferla 版法文转录（非官方），https://ferbos-jeanfrancois.legtux.org/wp-content/uploads/2022/02/Les-non-dupes-errent-AFI-1973-1974.pdf
+风格要素：一整讲的入口是一个读音规则；用日常句子（樱桃好吃）做语音示范。
+
+### S5 · 〈Lituraterre〉（1971，Littérature 第 3 期；Autres écrits）【部分已核】
+要点：他说自己这个新词的出发点是歧义（équivoque），并点出乔伊斯 ✔ 从 letter 滑到 litter，✔「d'une lettre (je traduis) à une ordure」（从一封信——我翻译——到一堆垃圾）。标题从拉丁词 litura（涂抹、擦掉）而来，他引了 Ernout & Meillet 的词源词典。
+来源：检索摘要 + MDPI Humanities 2023 论文 https://mdpi.com/2076-0787/12/5/117 ；fabula/droz 法文评注。
+风格要素：插入语「(je traduis)」——一边玩双关一边假装在做学术翻译；词源词典当道具。
+
+### S6 · 《文集》开篇〈Ouverture de ce recueil〉（1966-10，Écrits p.9）【仅转述，结构已核】
+要点（二手交叉印证）：以布丰「风格即人」开篇；问能否把公式「延长」为「人们对之说话的那个人」——这只是满足他提出的原则：在语言中，我们的讯息从大他者那里来，而且以颠倒的形式。结尾宣布：对象 a 回答了风格问题。
+〔法文首句我记得的形式：« Le style c'est l'homme », en rallierons-nous la formule, à seulement la rallonger : « l'homme à qui l'on s'adresse » ?——**未核，不可直接引用**〕
+风格要素：反问代替断言；拿一句法国人人知道的格言做手术。
+
+### S7 · Seminar XI 沙丁鱼罐头（1964-03-04 讲次；Sheridan 译 1977, ch.8 "The Line and the Light", p.95 一带）【部分已核】
+> 〔"It's a true story. I was in my early twenties or thereabouts—and at that time, of course, being a young intellectual, I wanted desperately to get away, see something different, throw myself into something practical, something physical, in the country say, or at the sea." …〕 Petit-Jean pointed out to me something ✔ floating on the surface of the waves. 〔It was a small can, a sardine can. … And Petit-Jean said to me—〕 ✔ "You see that can? Do you see it? Well, it doesn't see you!" 〔He found this incident highly amusing—I less so.〕 … ✔ it was looking at me, all the same.
+
+意译：这是个真事。我二十出头……那时作为年轻知识分子，我拼命想逃开，去做点实际的、体力的事……小让（Petit-Jean）指给我看浪尖上漂着的一个东西——一个沙丁鱼罐头……他对我说：你看见那个罐头了吗？你看见了吧？嗯，它可看不见你！他觉得这事很好笑——我没那么觉得。……可它仍然在看着我。
+来源：lacan.com 摘要、e-flux Journal #65 标题与转述、Ragland 论文（二手交叉印证）。
+风格要素：**讲课中罕见的自传叙事**，带自嘲（「年轻知识分子」想去当渔民）；笑话由别人讲，他拒绝笑，从「我没觉得好笑」切入理论（凝视）。
+
+### S8 · Seminar XI 最后一讲附近（1964-06；Sheridan 译 1977, p.263）【部分已核】
+> 〔"I give myself to you," the patient says again, "but this gift of my person … is changed inexplicably into a gift of shit."〕 ✔ "I love you, but, because inexplicably I love in you something more than you—the *objet petit a*—I mutilate you."
+
+意译：我爱你，但因为我莫名地爱你身上某种比你更多的东西——对象 a——我就毁伤你。
+来源：Goodreads 引语页（线索）+ Grace Tarpey〈Lacan's Psychoanalytic Way of Love〉引作 Lacan 1977, 263（1977 正是 Sheridan 译 Seminar XI 的 Hogarth 版年份，两者吻合）。https://lacancircle.com.au/wp-content/uploads/2020/09/Alves_Tarpie_Lacans_Psychoanalytic_Way_Love.pdf
+风格要素：用病人的口吻（直接引语）说理论；句中插入概念名（——对象 a——）。
+
+### S9 · Seminar VII 最后几讲（1960-07；Porter 译 1992, p.319 一带）【部分已核】
+> 〔"I propose then that, from an analytical point of view,"〕 ✔ "the only thing of which one can be guilty is of having given ground relative to one's desire."
+
+意译：〔所以我提出，从分析的观点看，〕人唯一可能有罪的，是在自己的欲望上让步了。
+（另有译法 "having given in on one's desire"。Porter 版出版社有 Norton / Routledge 两说，均为 1992。）
+风格要素：「我提出（je propose）」——把最强的伦理断言包装成一个审慎的提议。
+
+### S10 · Seminar XX〈Rings of string〉（1973-05-15 讲次；Seuil p.108，Fink 译 p.119 一带）【部分已核】
+> ✔ "Mathematical formalization is our goal, our ideal." 〔"Why? Because it alone is matheme, in other words, it alone is capable of being integrally transmitted."〕
+
+意译：数学形式化是我们的目标、我们的理想。为什么？因为只有它是数元，也就是说，只有它能被完整地传递。
+（后一句另有转述作 "it can be fully transmitted"；措辞待核。）
+风格要素：自问自答（「为什么？因为……」）是研讨班典型推进方式。
+
+### S11 · Seminar XXIII 第一讲（1975-11-18）【部分已核】
+要点：✔ sinthome 是后来写作 SYMPTÔME 的那个东西的旧写法（他说可在拉伯雷等十六世纪文献找到）；同一研讨班里他称 ✔ « la parlote du parlêtre, comme je l'ai appelé »（言在的闲扯，如我所称）。
+来源：staferla / AFI 法文转录（非官方）；Aubert〈Joyce Studies in Italy〉2013。
+风格要素：用拼写史开场；「comme je l'ai appelé」——不断提醒听众：这个词是我造的。
+
+### S12 · Seminar XX 「恨爱」（1973-03-20 讲次）【仅转述】
+要点：他提出 hainamoration（恨-爱）比「ambivalence（矛盾情感）」那个「杂种」词要好；爱同时就是恨，一个是另一个的反面（l'envers）。来源：Patricia McCarthy, The Letter https://theletter.ie/post/a-commentary-on-lacan-s-hainamoration （单一二手）
+风格要素：用新词「打倒」一个旧术语，顺手骂旧术语一句。
+
+### S13 · 〈Joyce le Symptôme〉（1975-06-16，索邦第五届国际乔伊斯研讨会）【仅转述】
+要点：他说症状废除了象征——说「乔伊斯-症状」和说「乔伊斯-象征」不是一回事；他承认自己「不由自主地」继承了弗洛伊德；乔伊斯被说成「freudened（被弗洛伊德化 / 被吓到 frightened）」，带着厌恶。二手来源还引他说：对我重要的不是模仿《芬尼根的守灵夜》，我永远比不上原作。
+来源：Morel〈The symptom abolishes the symbol〉（Taylor & Francis 章节摘要）；Aubert 2013；检索摘要。可信度：二手，原文未见。
+
+### 待补的样本（我知道出处、但本次一条都没核到，**不要直接用**）
+- 〈言语和语言在精神分析中的功能和领域〉（1953 罗马报告）中关于「人说话，是因为象征使他成为人」的段落。
+- 〈镜像阶段〉（1949）结尾「Tu es cela（汝即彼）」一段。
+- 〈无意识中字母的动因〉（1957）「我在我不在之处思，故我在我不思之处」一段。
+- Seminar I 第一讲「老师用随便什么打断沉默——一句讥讽，一脚」（禅宗老师）一段——**特别值得核**，它是他对自己教学法的明确说明。
+
