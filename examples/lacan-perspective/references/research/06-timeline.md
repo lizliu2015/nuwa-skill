@@ -1,5 +1,7 @@
 # 06 · 时间线、思想分期与身后近况
 
+2026-12-01 补核：网络放行后逐字核对，结果见各条标注（本文件只核标【推断/待核】的条目）
+
 调研日期：2026-12-01。本路只用 WebSearch（本会话 WebFetch 对 plato.stanford.edu、uidaho.edu、livreshebdo.fr 等主机均无法解析，未能读全文），因此多数条目是「搜索摘要交叉印证」，不是逐页核对原书；凡只有单一二手来源的都单独标注。
 可信度记号：【一手】= 拉康本人文本/出版物元数据；【二手交叉】= 两个以上独立二手来源一致；【单一二手】= 只有一个二手来源；【推断】= 我的推断。
 叙述人称：〔他说〕〔他做〕〔别人说〕〔我推断〕。
@@ -44,6 +46,7 @@
 - 〔别人说〕斯坦福哲学百科「Jacques Lacan」（Adrian Johnston 执笔；PhilPapers 的 SEP 链接书目页署名 Johnston）：学者有时把拉康分成三期，每期以一个界域为优先——早期想象界（1930s–40s）、中期象征界（1950s）、晚期实在界（1960s–70s）；但紧接着说这种 "neat and clean periodization should be taken with several grains of salt"（这种整齐的分期得打几分折扣），因为有贯穿全程、不按早中晚走的连续性与断裂。【二手交叉：SEP 多个存档版本的搜索摘要 + uidaho 镜像摘要；未能读全文】
 - 〔别人说〕同一词条把真正的转折点放在 **1959–60（第 7 期《精神分析的伦理》）**：这一年开始追问 1950s「回到弗洛伊德」对语言的优先地位，实在界从此上升为焦点。也就是说，「实在界期」的起点不是 1970s 的结，而是 1959–60 的「物」（das Ding）。【二手交叉：SEP 存档摘要】
 - 〔我推断〕三分法的实际问题：(1) 「实在界」一词 1953 年就有（RSI 三元在 1953-07 的讲演《象征、想象与实在》里已并列），只是位置是边缘的「被排除者」；(2) 「想象界期」其实是前精神分析或半精神分析期（论文、家庭情结），拉康本人 1966 年把它称为「我们的前身」（nos antécédents），算作史前史而不是一个「理论时期」。
+  - 补核：(1) ✔ 1953-07-08 讲演《Le symbolique, l'imaginaire et le réel》原文已读（ecole-lacanienne.net 所存版本，题注：为开启 SFP 活动而作），三词并列于标题，日期精确为 1953-07-08；(2)「De nos antécédents」是《文集》中的篇名，本次未直接核《文集》原书，仍据二手。
 
 ### 2.2 雅克-阿兰·米勒的分法（拉康派「官方」视角）
 - **「第一教学 / 最后教学 / 最最后教学」**：米勒把 1976-05-17《第 11 期研讨班英文版序》视为「最最后教学」（tout dernier enseignement）的起点——那篇序里拉康把无意识重新界定在「意义之外」。米勒把这段读成拉康思想内部的**断裂**；而鲁迪内斯科把它读成早已有之的「不可符号化的实在」这一想法的明确化，即**连续**。两种读法直接对立。【二手交叉：J. Lenoble, UCLouvain CPDR 工作论文 165《dernier Lacan》（引米勒 2006–07 课程《Le tout dernier Lacan》）】
@@ -55,6 +58,12 @@
   4. 碎片化的享乐（第 11 期，部分冲动、对象 a 作为能指链与身体的「接缝」）；
   5. 话语性享乐（第 16–17 期，剩余享乐 plus-de-jouir 被嵌进四种话语）；
   6. 非关系（第 20 期，「没有性关系」，享乐成为首要项，能指本身是享乐的原因）。
+  - **2026-12-01 补核（部分核到，状态改为【二手交叉 + 米勒课程原文片段】）**：来源是 archive.org 全文检索（下载服务器不通，只能读到检索片段）——(a) 米勒 1998–99 年课程转录（archive.org 条目 19911992DeLaNatureDesSemblantsJAMiller 中「1998-1999 - Le réel dans l'expérience analytique」）；(b) 一部英文专著（archive.org 条目 psychoanalysix-of-ai，引 *Psychoanalytical Notebooks* 34, 2019）列出六项。核到的情况：
+    - 六项名称 ✔：英文专著列为 Imaginarization of Jouissance / Signifierisation of Jouissance / Impossible Jouissance / Normal Jouissance / Discursive Jouissance / The Non-Rapport；米勒课程片段可见 « Second paradigme. La signifiantisation de la jouissance »、第三范式「可以称为不可能的享乐（la jouissance impossible）……享乐过渡到实在」、« j'appelle ce cinquième paradigme, pour l'instant en tout cas, la jouissance discursive »、« le sixième paradigme, c'est ce concept de non-rapport »。
+    - **更正 第 4 项**：米勒的名称是「正常的享乐」（Normal Jouissance，据英文专著转述，并说他也可以换个叫法）；课程片段里有 « je l'ai appelé par précaution “la jouissance fragmentée” »（我出于谨慎称之为「碎片化的享乐」），即享乐「以对象小 a 的形式」碎片化，对应第 11 期。所以「碎片化」是米勒的备选称呼，正式名称应写「正常的享乐」。
+    - **补充 第 5 项**：英文专著称该范式出现于第 16、17 期与《Radiophonie》（1970），不止第 16–17 期。
+    - 第 3 项对应第 7 期 ✔（英文专著：« arrives in Seminar VII »）；第 1、2、6 项的期数对应未逐字核到，维持原记忆。
+    - 出版信息补充：另有 Jorge Jauregui 英译「Paradigms of Jouissance」，*Lacanian Ink* 17（2000），多部专著引作 pp. 10–47；法文原刊各家多引作 *La Cause freudienne* 43, 1999-10（个别引作 42 期，页码 4–21 / 7–29 不一），未核原刊。
   —— 这一分法的要点是：**拉康不是从想象走到象征再走到实在，而是一再改写「语言如何处理享乐」**，每一次改写都让前一版本的能指优先性降一级。
 - 〔别人说〕米勒在 1999–2000 年课程中还有一个更短的对象 a 轨迹：对象 a 先有逻辑一致性，然后是假相（semblant），最后是给出享乐的能指。【单一二手：Return 刊物引文摘要】
 
@@ -134,7 +143,7 @@
 ## 没查到 / 信息不足的维度
 
 - 本会话 WebFetch 无法访问 plato.stanford.edu、uidaho.edu、livreshebdo.fr、lacanonline.com（主机无法解析），所以 SEP、Livres Hebdo、Lacan Online 都只读到搜索摘要，没逐段核对。需要在会话网络设置中放行这些主机才能补读。
-- 米勒「享乐六范式」的具体六项内容：只确认了出版信息，内容是我的记忆，标【推断/待核】。
+- 米勒「享乐六范式」的具体六项内容：只确认了出版信息，内容是我的记忆，标【推断/待核】。〔2026-12-01 补核：六项名称已经 archive.org 全文检索核到（第 4 项更正为「正常的享乐」，「碎片化」是米勒的备选称呼），详见 2.2；原刊未读。〕
 - 「镜像阶段报告讲了十分钟被打断」的细节：无出处。
 - 克莱朗博「notre seul maître en psychiatrie」的法文原句与《文集》页码：只见到葡文/英文转述。
 - ALI（国际拉康协会）的成立年份与沿革：零结果。
